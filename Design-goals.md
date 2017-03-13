@@ -1,6 +1,6 @@
 # Design goals
 
-TL;DR
+**TL;DR**
 1. Keep it simple as JavaScript
 2. Align syntax with EcmaScript
 3. JavaScript devs are first class citizens
