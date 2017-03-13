@@ -10,7 +10,7 @@ Builtin types available in TurboScript
 * int64
 * float32
 * float64
-* Array<T>
+* Array&#60;T&#62;
 * class
-* class<T>
+* class&#60;T&#62;
 * enum
