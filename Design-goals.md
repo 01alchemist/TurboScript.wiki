@@ -1,5 +1,3 @@
-# Design goals
-
 **TL;DR**
 * Keep it simple as JavaScript
 * Align syntax with EcmaScript
