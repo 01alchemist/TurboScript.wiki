@@ -2,14 +2,13 @@
 Basic types available in TurboScript
 
 ## Boolean
-The most basic datatype is the simple true/false value, which JavaScript, TypeScript and TurboScript call a boolean value.
-`boolean`
+The most basic datatype is the simple true/false value, which JavaScript, TypeScript and TurboScript call a `boolean` value.
 ```typescript
 let isDone: boolean = false;
 ```
 
 ## Integer
-
+A number which is not a fraction; a whole number. TurboScript has 8 integer types
 
 `uint8`
 `uint16`
@@ -35,9 +34,6 @@ let long:int64 = 0xffffffff;
 
 ## String
 `string`
-
-## Array
-`Array<T>`
 
 ## Enum
 `enum`
