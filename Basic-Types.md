@@ -3,6 +3,7 @@ Basic types available in TurboScript
 
 ## Boolean
 The most basic datatype is the simple true/false value, which JavaScript, TypeScript and TurboScript call a `boolean` value.
+
 ```typescript
 let isDone: boolean = false;
 ```
