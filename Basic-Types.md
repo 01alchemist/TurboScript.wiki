@@ -33,9 +33,6 @@ let long:int64 = 0xffffffff;
 `float32`
 `float64`
 
-## String
-`string`
-
 ## Enum
 `enum`
 
