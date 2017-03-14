@@ -9,4 +9,4 @@
 TurboScript born to enhance javascript therefor JavaScript developers are the first class citizens
 
 ## Syntax
-Since TurboScript is a strict typed language and syntax is same as javascript; it will be a strict TypeScript.
+Since TurboScript is a strict typed language and syntax is same as javascript; it is a strict TypeScript.
