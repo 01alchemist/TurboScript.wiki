@@ -1,4 +1,4 @@
-# Introduction
+# Introduction 🚧 
 Basic types available in TurboScript
 
 ## Boolean
