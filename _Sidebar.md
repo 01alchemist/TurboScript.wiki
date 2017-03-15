@@ -1,3 +1,3 @@
-* [Quick Start](quickstart)
-* [Tutorials](tutorials)
-* [Handbook](handbook)
+* [Quick Start](Quick-start)
+* [Tutorials](Tutorials)
+* [Handbook](Handbook)
