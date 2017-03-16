@@ -2,6 +2,7 @@
 
 * [Quick start](Quick-start)
 * [Tutorials](Tutorials)
+* [TurboScript Reference](TurboScript-Reference)
 * [What's New](What's-New)
 * [Handbook](Handbook)
 
