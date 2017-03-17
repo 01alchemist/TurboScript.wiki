@@ -108,6 +108,35 @@ These objects represent and interact with structured data buffers and data coded
 This chapter documents all the [TurboScript statements and declarations](Statements-and-declarations).
 
 ### Control flow
-#### [Block](Block-Statement)
+#### [Block](Statement-Block)
 A block statement is used to group zero or more statements. The block is delimited by a pair of curly brackets.
 
+#### [break](Statement-break)
+Terminates the current loop, switch, or label statement and transfers program control to the statement following the terminated statement.
+
+### [continue](Statement-continue)
+Terminates execution of the statements in the current iteration of the current or labeled loop, and continues execution of the loop with the next iteration.
+
+### [Empty](Statement-Empty)
+An empty statement is used to provide no statement, although the JavaScript syntax would expect one.
+
+### [if...else](Statement-if...else)
+Executes a statement if a specified condition is true. If the condition is false, another statement can be executed.
+
+### [switch](Statement-switch)
+Evaluates an expression, matching the expression's value to a case clause, and executes statements associated with that case.
+
+### [throw](Statement-throw) 💥 🕥
+Throws a user-defined exception.
+
+### [try...catch](Statement-try...catch) 💥 🕥
+Marks a block of statements to try, and specifies a response, should an exception be thrown.
+
+## Declarations
+
+### [var](Declarations-var) 
+Declares a variable, optionally initializing it to a value.
+### [let](Declarations-let)
+Declares a block scope local variable, optionally initializing it to a value.
+### [const](Declarations-const)
+Declares a read-only named constant.
