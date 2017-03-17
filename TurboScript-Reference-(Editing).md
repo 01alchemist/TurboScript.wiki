@@ -108,6 +108,6 @@ These objects represent and interact with structured data buffers and data coded
 This chapter documents all the [TurboScript statements and declarations](Statements-and-declarations).
 
 ### Control flow
-#### [Block](Statement::Block)
+#### [Block](Block-Statement)
 A block statement is used to group zero or more statements. The block is delimited by a pair of curly brackets.
 
