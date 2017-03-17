@@ -118,7 +118,7 @@ Terminates the current loop, switch, or label statement and transfers program co
 Terminates execution of the statements in the current iteration of the current or labeled loop, and continues execution of the loop with the next iteration.
 
 ### [Empty](Statement-Empty)
-An empty statement is used to provide no statement, although the JavaScript syntax would expect one.
+An empty statement is used to provide no statement, although the TurboScript syntax would expect one.
 
 ### [if...else](Statement-if...else)
 Executes a statement if a specified condition is true. If the condition is false, another statement can be executed.
@@ -140,3 +140,30 @@ Declares a variable, optionally initializing it to a value.
 Declares a block scope local variable, optionally initializing it to a value.
 ### [const](Declarations-const)
 Declares a read-only named constant.
+
+## Functions and classes
+
+### [function](function)
+Declares a function with the specified parameters.
+### [return](return)
+Specifies the value to be returned by a function.
+### [class](class)
+Declares a class.
+
+## Iterations
+### [for](Iterations-for)
+Creates a loop that consists of three optional expressions, enclosed in parentheses and separated by semicolons, followed by a statement executed in the loop.
+### [while](Iterations-while)
+Creates a loop that executes a specified statement as long as the test condition evaluates to true. The condition is evaluated before executing the statement.
+
+## Others
+### [debugger](debugger)
+Invokes any available debugging functionality. If no debugging functionality is available, this statement has no effect.
+### [export](export)
+Used to export functions to make them available for imports in external modules, another scripts.
+### [import](import)
+Used to import functions exported from an external module, another script.
+### [label](label)
+Provides a statement with an identifier that you can refer to using a break or continue statement.
+
+## Expressions and operators
