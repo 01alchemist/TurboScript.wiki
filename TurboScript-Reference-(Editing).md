@@ -9,6 +9,7 @@ This chapter documents all the TurboScript standard built-in objects, along with
 | 🍼   | Need improvement |
 | 🚧   | Implementing |
 | 🕥   | Planned |
+| 💥   | Not all targets support |
 | ❗️   | Bug in Implementation |
 | 👎   | Not usable |
 | ❌   | Removed |
@@ -79,3 +80,34 @@ These objects represent collections which use keys; these contain elements which
 
 ## Vector collections
 SIMD vector data types are objects where data is arranged into lanes.
+
+* [SIMD](SIMD) 🕥
+* [SIMD.Float32x4](SIMD.Float32x4) 🕥
+* [SIMD.Float64x2](SIMD.Float64x2) 🕥
+* [SIMD.Int8x16](SIMD.Int8x16) 🕥
+* [SIMD.Int16x8](SIMD.Int16x8) 🕥
+* [SIMD.Int32x4](SIMD.Int32x4) 🕥
+* [SIMD.Uint8x16](SIMD.Uint8x16) 🕥
+* [SIMD.Uint16x8](SIMD.Uint16x8) 🕥
+* [SIMD.Uint32x4](SIMD.Uint32x4) 🕥
+* [SIMD.Bool8x16](SIMD.Bool8x16) 🕥
+* [SIMD.Bool16x8](SIMD.Bool16x8) 🕥
+* [SIMD.Bool32x4](SIMD.Bool32x4) 🕥
+* [SIMD.Bool64x2](SIMD.Bool64x2) 🕥
+
+## Structured data
+These objects represent and interact with structured data buffers and data coded using JavaScript Object Notation (JSON).
+
+* [ArrayBuffer](ArrayBuffer) 💥 🕥
+* [SharedArrayBuffer](SharedArrayBuffer) 💥 🕥
+* [Atomics](Atomics) 💥 🕥
+* [DataView](DataView) 💥 🕥
+* [JSON](JSON) 💥 🕥
+
+## Statements
+This chapter documents all the [TurboScript statements and declarations](Statements-and-declarations).
+
+### Control flow
+#### [Block](Statement/Block)
+A block statement is used to group zero or more statements. The block is delimited by a pair of curly brackets.
+
