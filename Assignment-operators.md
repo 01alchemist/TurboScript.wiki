@@ -11,7 +11,6 @@ The basic assignment operator is equal (=), which assigns the value of its right
 | Multiplication assignment       | x *= y             | x = x * y   |
 | Division assignment             | x /= y             | x = x / y   |
 | Remainder assignment            | x %= y             | x = x % y   |
-| Exponentiation assignment       | x **= y            | x = x ** y  |
 | Left shift assignment           | x <<= y            | x = x << y  |
 | Right shift assignment          | x >>= y            | x = x >> y  |
 | Unsigned right shift assignment | x >>>= y           | x = x >>> y |
