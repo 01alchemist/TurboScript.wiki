@@ -167,3 +167,89 @@ Used to import functions exported from an external module, another script.
 Provides a statement with an identifier that you can refer to using a break or continue statement.
 
 ## Expressions and operators
+This chapter documents all the [TurboScript expressions and operators](Expressions-and-Operators).
+
+### Primary expressions
+Basic keywords and general expressions in TurboScript.
+### [this](Expression-this)
+The this keyword refers to the function's execution context.
+### [function](Expression-function)
+The function keyword defines a function expression.
+### [class](Expression-class)
+The class keyword defines a class expression.
+### [( )](Expression-group)
+Grouping operator.
+
+## Left-hand-side expressions
+Left values are the destination of an assignment.
+
+### [Property accessors](Property-accessors)
+Member operators provide access to a property or method of an object
+(object.property).
+
+### [new](Expression-new)
+The new operator creates an instance of a constructor.
+
+### [super](Expression-super)
+The super keyword calls the parent constructor.
+
+## Increment and decrement
+Postfix/prefix increment and postfix/prefix decrement operators.
+
+### [A++](Arithmetic-operators#Increment)
+Postfix increment operator.
+### [A--](Arithmetic-operators#Decrement)
+Postfix decrement operator.
+### [++A](Arithmetic-operators#Increment)
+Prefix increment operator.
+### [--A](Arithmetic-operators#Decrement)
+Prefix decrement operator.
+
+## Unary operators
+A unary operation is operation with only one operand.
+
+### [delete](Unary-operator-delete)
+The delete operator deletes a property from an object.
+### [void](Unary-operator-void)
+The void operator discards an expression's return value.
+### [typeof](Unary-operator-typeof)
+The typeof operator determines the type of a given object.
+### [+](Arithmetic-operators#Unary_plus)
+The unary plus operator converts its operand to Number type.
+### [-](Arithmetic-operators#Unary_negation)
+The unary negation operator converts its operand to Number type and then negates it.
+### [~](Bitwise-operators#Bitwise_NOT)
+Bitwise NOT operator.
+### [!](Logical-operators#Logical_NOT)
+Logical NOT operator.
+
+## Arithmetic operators
+Arithmetic operators take numerical values (either literals or variables) as their operands and return a single numerical value.
+
+### [+](Arithmetic-operators#Addition)
+Addition operator.
+### [-](Arithmetic-operators#Substraction)
+Subtraction operator.
+### [/](Arithmetic-operators#Division)
+Division operator.
+### [*](Arithmetic-operators#Multiplication)
+Multiplication operator.
+### [%](Arithmetic-operators#Remainder)
+Remainder operator.
+
+## Relational operators
+A comparison operator compares its operands and returns a boolean value based on whether the comparison is true.
+
+### [instanceof](instanceof)
+The instanceof operator determines whether an object is an instance of another object.
+### [<](Comparison-operator#Less_than)
+Less than operator.
+### [>](Comparison-operator#Greater_than)
+Greater than operator.
+### [<=](Comparison-operator#Less_than_or_equal)
+Less than or equal operator.
+### [>=](Comparison-operator#Greater_than_or_equal)
+Greater than or equal operator.
+
+
+
