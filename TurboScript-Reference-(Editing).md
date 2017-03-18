@@ -251,5 +251,43 @@ Less than or equal operator.
 ### [>=](Comparison-operator#Greater_than_or_equal)
 Greater than or equal operator.
 
+## Equality operators
+The result of evaluating an equality operator is always of type Boolean based on whether the comparison is true.
 
+### [==]()
+Equality operator.
+### [!=](
+Inequality operator.
+### [===](
+Identity operator.
+### [!==](
+Nonidentity operator.
+
+## Bitwise shift operators
+Operations to shift all bits of the operand.
+
+### [<<](
+Bitwise left shift operator.
+### [>>](
+Bitwise right shift operator.
+### [>>>](
+Bitwise unsigned right shift operator.
+
+## Binary bitwise operators
+Bitwise operators treat their operands as a set of 32 bits (zeros and ones) and return standard JavaScript numerical values.
+
+### [&](
+Bitwise AND.
+### [|](
+Bitwise OR.
+### [^](
+Bitwise XOR.
+
+## Binary logical operators
+Logical operators are typically used with boolean (logical) values, and when they are, they return a boolean value.
+
+### [&&](
+Logical AND.
+### [||](
+Logical OR.
 
