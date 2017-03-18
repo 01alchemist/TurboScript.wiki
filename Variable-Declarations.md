@@ -1,7 +1,7 @@
 # Introduction 🚧
 TurboScript supports `let` `const` and `var` variable declarations. `let` and `var` has same meaning in the current version, this may change in the future versions.
 
-## `var` declarations
+### `var` declarations
 Declaring a variable in JavaScript has always traditionally been done with the var keyword.
 
 ```typescript
@@ -18,7 +18,7 @@ function f():uint32 {
 }
 ```
 
-## `const` declarations
+### `const` declarations
 const declarations are another way of declaring variables.
 ```typescript
 const numLivesForCat = 9;
