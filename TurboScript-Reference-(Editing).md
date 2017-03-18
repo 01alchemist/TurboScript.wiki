@@ -1,6 +1,6 @@
 Editing... :construction:
 
-This part of the TurboScript section serves as a repository of facts about the TurboScript language. Read more [about this reference](About-this-reference).
+This part of the TurboScript section serves as a repository of facts about the TurboScript language. Read more [about this reference](About-this-reference). Most of this reference is redundant to JavaScript language reference. You may check [difference between JavaScript and TurboScript](Difference-between-JavaScript-and-TurboScript) for non-standard language features added in to TurboScript.
 # Global Objects
 This chapter documents all the TurboScript standard built-in objects, along with their methods and properties.
 
