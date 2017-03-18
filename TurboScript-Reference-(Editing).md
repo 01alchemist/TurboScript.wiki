@@ -254,40 +254,71 @@ Greater than or equal operator.
 ## Equality operators
 The result of evaluating an equality operator is always of type Boolean based on whether the comparison is true.
 
-### [==]()
+### [==](Comparison-operator#Equality)
 Equality operator.
-### [!=](
+### [!=](Comparison-operator#Inequality)
 Inequality operator.
-### [===](
+### [===](Comparison-operator#Identity)
 Identity operator.
-### [!==](
+### [!==](Comparison-operator#Nonidentity)
 Nonidentity operator.
 
 ## Bitwise shift operators
 Operations to shift all bits of the operand.
 
-### [<<](
+### [<<](Bitwise-operators#Left_shift)
 Bitwise left shift operator.
-### [>>](
+### [>>](Bitwise-operators#Right_shift)
 Bitwise right shift operator.
-### [>>>](
+### [>>>](Bitwise-operators#Unsigned_right_shift)
 Bitwise unsigned right shift operator.
 
 ## Binary bitwise operators
 Bitwise operators treat their operands as a set of 32 bits (zeros and ones) and return standard JavaScript numerical values.
 
-### [&](
+### [&](Bitwise-operators#Bitwise_AND)
 Bitwise AND.
-### [|](
+### [|](Bitwise-operators#Bitwise_OR)
 Bitwise OR.
-### [^](
+### [^](Bitwise-operators#Bitwise_XOR)
 Bitwise XOR.
 
 ## Binary logical operators
 Logical operators are typically used with boolean (logical) values, and when they are, they return a boolean value.
 
-### [&&](
+### [&&](Logical-operators#Logical_AND)
 Logical AND.
-### [||](
+### [||](Logical-operators#Logical_OR)
 Logical OR.
 
+## Conditional (ternary) operator
+### [(condition ? ifTrue : ifFalse)](Conditional-operator)
+The conditional operator returns one of two values based on the logical value of the condition.
+
+## Assignment operators
+An assignment operator assigns a value to its left operand based on the value of its right operand.
+
+### [=](Assignment-operators#Assignment)
+Assignment operator.
+### [*=](Assignment-operators#Multiplication_assignment)
+Multiplication assignment.
+### [/=](Assignment-operators#Division_assignment)
+Division assignment.
+### [%=](Assignment-operators#Remainder_assignment)
+Remainder assignment.
+### [+=](Assignment-operators#Addition_assignment)
+Addition assignment.
+### [-=](Assignment-operators#Substraction_assignment)
+Subtraction assignment
+### [<<=](Assignment-operators#Left_shift_assignment)
+Left shift assignment.
+### [>>=](Assignment-operators#Right_shift_assignment)
+Right shift assignment.
+### [>>>=](Assignment-operators#Unsigned_right_shift_assignment)
+Unsigned right shift assignment.
+### [&=](Assignment-operators#Bitwise_AND_assignment)
+Bitwise AND assignment.
+### [^=](Assignment-operators#Bitwise_XOR_assignment)
+Bitwise XOR assignment.
+### [|=](Assignment-operators#Bitwise_OR_assignment)
+Bitwise OR assignment.
