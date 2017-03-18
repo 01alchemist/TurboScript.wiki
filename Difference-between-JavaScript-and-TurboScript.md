@@ -1,5 +1,5 @@
 # Introduction
-This page intended to understand what are the differences between JavaScript and TurboScript. Most of the JavaScript language features are available in TurboScript. For high performance TurboScript added more advanced features which are listed below.
+This page intended to understand what are the differences between JavaScript and TurboScript. Most of the JavaScript language features are available in TurboScript. For high performance programming TurboScript added more advanced features which are listed below.
 
 ## Pointer
 A pointer is a variable which holds the memory address of another variable. We can have a pointer to any variable type.
