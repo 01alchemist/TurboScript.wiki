@@ -28,3 +28,7 @@ Customizes the JavaScript operators for operands of user-defined types. Overload
 operator op
 ```
 `op` - any of the following 38 operators:`+` `-` `*` `/` `%` `ˆ` `&` `|` `~` `!` `=` `<` `>` `+=` `-=` `*=` `/=` `%=` `ˆ=` `&=` `|=` `<<` `>>` `>>=` `<<=` `==` `!=` `<=` `>=` `&&` `||` `++` `--` `,` `->*` `->` `( )` `[ ]`
+
+## Generic Parameters
+
+
