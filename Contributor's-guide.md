@@ -4,3 +4,17 @@
 3. Create a wiki page for new feature so others can discuss on it.
 4. Since TurboScript born to enhance JavaScript, create JavaScript friendly syntax or language features.
 5. Another important thing is TurboScript is about maximum speed therefore choose speed over all other things.
+
+# Branching
+We are using [waffle](https://waffle.io) to track project. waffle’ll move an issue to **`in progress`** and assign it to you if you reference it in the branch name? 
+Just put the issue number at the beginning of the branch name with a `-` or `_` behind it or anywhere else in the branch name with a `#` in front of it.
+
+Here are some example branch names:
+
+```
+123-fix-bug
+bug-fix#123
+bug-fix-username/repo#123  (issue in another repo)
+```
+
+📋 ⚠️  if you're using slashes in your branch names for issues in the same repo (eg: feature/featureName), you'll need to follow these [directions](https://intercom.help/waffleio/faq/waffle-workflow/is-there-any-way-to-move-an-issue-in-progress-without-manually-drag-and-dropping-it-on-my-waffle-board).
