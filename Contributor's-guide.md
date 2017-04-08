@@ -1,9 +1,10 @@
 # Simple rules
 1. Keep it simple
-2. Take any tasks from backlog or create your own favorite feature.
-3. Create a wiki page for new feature so others can discuss on it.
-4. Since TurboScript born to enhance JavaScript, create JavaScript friendly syntax or language features.
-5. Another important thing is TurboScript is about maximum speed therefore choose speed over all other things.
+2. You may use [waffle](https://waffle.io/01alchemist/TurboScript) to track project
+2. Take any tasks from backlog or create your own favorite feature
+3. Create a wiki page for new critical features so new members can understand it well
+4. Since TurboScript born to enhance JavaScript, create JavaScript friendly syntax or language features
+5. Another important thing is TurboScript is about maximum speed therefore choose speed over all other things
 
 # Branching
 We are using [waffle](https://waffle.io/01alchemist/TurboScript) to track project. waffle’ll move an issue to **`in progress`** and assign it to you if you reference it in the branch name? 
