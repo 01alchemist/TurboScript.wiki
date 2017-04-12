@@ -1,5 +1,5 @@
 * [Home](./)
-* [Design Goals](Design goals)
+* [Design Goals](Design-goals)
 * [Quick start](Quick-start)
 * [Tutorials](Tutorials)
 * [What's New](What's-New)
