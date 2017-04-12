@@ -1,5 +1,6 @@
 ### Welcome to the TurboScript wiki!
 
+* [Goals](Goals)
 * [Quick start](Quick-start)
 * [Tutorials](Tutorials)
 * [TurboScript Reference](TurboScript-Reference)
