@@ -4,3 +4,4 @@
 * [Tutorials](Tutorials)
 * [What's New](What's-New)
 * [Handbook](Handbook)
+* [Technical docs](tech-docs)
