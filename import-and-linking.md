@@ -23,9 +23,9 @@ Notes: All declare syntax outside library source should allocate imports. import
 
 ### import strategy 
 #### Static linking
-`if declare and available in binary importer ---> no import`
+`if a function declared and available in binary importer ---> no import`
 
-`if declare and not available in binary importer ---> import`
+`if declared and not available in binary importer ---> import`
 #### Dynamic linking
-`if declare ---> import`
+`if a function declared ---> import`
 
