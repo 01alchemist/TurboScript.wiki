@@ -15,10 +15,17 @@ special tbs file where all javascript methods declared. it should be outside lib
 ```typescript
 import {func,global_var,memory} from "./bin/module.wasm"
 ``` 
+import from compiled wasm should parse wasm binary and generate an internal structure of module.
+this will allow conditional import of desired part of the module. imported wasm modules can be linked dynamically or statically. While linking statically, offsets of function index, import index, call index etc. need to be adjusted.
 unwanted functions from imported wasm should be removed and combine in to one wasm output.
 
 Notes: All declare syntax outside library source should allocate imports. import from wasm binary need a wasm binary parser.
 
 ### import strategy 
-`if library && declare ---> no import`
+#### Static linking
+`if declare and available in binary importer ---> no import`
+
+`if declare and not available in binary importer ---> import`
+#### Dynamic linking
 `if declare ---> import`
+
