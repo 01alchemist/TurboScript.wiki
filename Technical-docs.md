@@ -1,1 +1,1 @@
-* [Import & Linking](import and linking)
+* [Import and Linking](import-and-linking)
